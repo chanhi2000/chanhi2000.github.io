@@ -1,0 +1,13 @@
+{
+  "channel": {
+    "id": "ZAINKEEPSCODE",
+    "name": "ZAINKEEPSCODE",
+    "profile": "https://yt3.googleusercontent.com/oUPJmmNcguz4OrGYJez4s7ft1f9AdHXbVW_MrorB7b617EV5CA4KQ99pZWg4GpsV_MxW3HQluw=s160-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/sVPoAHAEP-QFobyOSpW8rXAOZeEsQls9QiCjpYvY-kx6Yz-SeqzA5PkkpW7EWD-A4mD3AvP5=w2120-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj"
+  },
+  "videos": [
+    { "id": "tCoTXZoyEFQ", "title": "Build a Responsive NFT Website with React: Step-by-Step Guide for Beginners!" },
+    { "id": "TJHh-Fzjh70", "title": "Next.js Full Stack Responsive Social Media App Tutorial with Supabase | React.js Next.js Full Course" },
+    { "id": "gpqoZQ8GNK8", "title": "React Responsive Gym Website Tutorial Using ReactJs | React js Projects for Beginners | Deploy" }
+  ]
+}

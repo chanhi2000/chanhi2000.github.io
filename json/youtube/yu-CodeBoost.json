@@ -1,0 +1,11 @@
+{
+  "channel": {
+    "id": "CodeBoost",
+    "name": "Code Boost",
+    "profile": "https://yt3.googleusercontent.com/ytc/AIdro_nPIUMkJz4G_B5iSCCkFEjcRdiy9M-KWKnAsbOXWj3atQ=s160-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/NYwsnnzjSaKf-CsHPLUZh3-UwjLxVdn2Pi5dyLfPNZwxS3D3INiGUNctIGwI2Qb220jzCO2d=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj"
+  },
+  "videos": [
+    { "id": "sSWGdj8a5Fs", "title": "How to Build a Stopwatch Timer using React Hooks" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "channel": {
+    "id": "thedevenvironment",
+    "name": "The Dev Environment",
+    "profile": "https://yt3.googleusercontent.com/TMZ5K-pIOaBJwM8bhMCkdFc8Qm28v-cUqMMCDMCt5GRI6aMBKiEjNKgLDULeLUxe3AyFB3AnsA=s160-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/m4W6xujyroD-CjB5hw6fGxNi0MVaU6c1Uq4HMzng7h_FsUt3rKIkQNQTtz6nmpgSWNhiGbd5=w2120-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj"
+  },
+  "videos": [
+    { "id": "Xb-HxFGayfY", "title": "Getting Started with React Native & Expo in 2024 (Typescript, Unit Tests, Styling, Expo Router, etc)" },
+    { "id": "sJii6Y2nBjU", "title": "React + Typescript Coding Challenge ⚛ [Junior / Intermediate]" },
+    { "id": "1p9sdvKUbUY", "title": "Mastering React Native & Expo: From Scratch! Pt.1 🌟" }
+  ]
+}
